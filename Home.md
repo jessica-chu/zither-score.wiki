@@ -16,6 +16,10 @@
 * Homework Pages: labeled as `Homework[#]:Problem[#]`
 * Reference Pages: labeled as `Ref[#]:[Page Keyword]`
 * Meeting Notes: labeled as `Meeting[#]:[date]`
+# Workflow
+* _Thursdays 1:00-1:45_ Group Meetings
+* _Sundays_ Prepare for status meeting. Finish any hw due that week. 
+* _Mondays or Wednesdays_ Pull Requests will be approved or commented on. Status Meetings.
 # Links
 ### Our individual Github Repos: 
 * [Mengting Xia](https://github.com/MXia000/zither-score)
