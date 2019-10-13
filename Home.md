@@ -9,7 +9,7 @@
 * Jessica Chu - jchu0398@gmail.com
 * Xiaoyan Zhang - yannis.zxy@gmail.com
 * Mengting Xia - Mxia7498@gmail.com
-* Yu Ting Yang - [need email]
+* Yu Ting Yang - yuting7376@gmail.com
 * Leah Meza - meza.isabela.leah@gmail.com
 ***
 # Searching for .... 
@@ -26,7 +26,7 @@
 * [Jessica Chu](https://github.com/jessica-chu/zither-score)
 * [Xiaoyan Zhang](https://github.com/XiaoyanZhang0999/zither-score)
 * [Leah Meza](https://github.com/leahmezacs/forked-zither)
-* Yu Ting Yang - need forked repo link
+* [Yu Ting Yang](https://github.com/uting98/zither-score)
 ### Slack 
 [Join our Slack Channel!](https://join.slack.com/t/zither-score/shared_invite/enQtNzc4MzY4MzIxMzk0LWMwYTQ0NGIyZDQ4Yjk0ZjZmNzM4MTdmYTM5NDlmMDAwYmY2ZGU2MDBiOWQ5N2VkOTFiMTdmNDM0ZWFjOTVhNGE)
 ### Google Doc Folder
