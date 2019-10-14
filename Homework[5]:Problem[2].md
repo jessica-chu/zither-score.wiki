@@ -30,5 +30,10 @@ Henry Wang is a 47 year old banker in NYC. He isn’t married just yet and most 
 Maria Gonzalez is 23 years old and she was born in the United States.  She was Education major in Queens college.  She lives in Flushing, Queens.  Although her major is not related to music, she loves different kinds of instruments.  Therefore, she goes to classes in the day time, after she finished school works, she usually watch YOUTUBE Channels to listen to different kinds of instruments playing.  Now she heard about our Zither Score app, she wants to learn it.
 
 Maria did not know any music-based technology, she did not know how to read any kind of music notes.  But after she heard about our zither score app, she realized that our app is easy to use, and is a great place to learn for a beginner.  In most apps or the instruments she watched on YOUTUBE channels, most are very hard to understand.  Also, she wants to learn Chinese instrument since she thought the chinses instrument was very mysterious. So it will be great that there is a simple app for her to learn it. 
+
 ***
+
+![image](https://raw.githubusercontent.com/leahmezacs/zither-score/master/host_images/pasted%20image%200.f68w460avj7.png)
+## Yu Ting
+Jenny is a 33 year old and she lives in New York. During her free time, she loves to hang out with her friends and spends time on her work as a publisher. One of her main focus of the work is to consolidate Chinese zither scores into books, and she used to draw it out by hand then make a copy and then combined it to the book. But one day, she found that it is pretty annoying to always need to erase the work and always make the paper unclean when she makes a mistake, so she decided to search a website online and see if it's possible to create the music scores online and combine to a book, so she won’t need to handwrite it anymore.
 
