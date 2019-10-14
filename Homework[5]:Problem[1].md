@@ -2,7 +2,7 @@
 * Zither musician 
 * Music major college student trying to learn Chinese zither *(Xiaoyan)*
 * Instructor/teacher of Chinese zither *(Mengting)*
-* Publisher who consolidates Chinese zither scores into books
+* Publisher who consolidates Chinese zither scores into books *(Yu Ting Yang)*
 * Composers who use cipher/numbered musical notation *(Jessica)*
 * A hipster who is into antique items and happens to purchase a zither *(Leah)*
 
@@ -11,6 +11,7 @@
 * How can the teacher assign a music score for a group of students to practice? *(Mengting)*
 * People who suffer from arthritis can be more at ease *(Leah)*
 * It is hard to find a website dedicated to just zither score sheets. *(Jessica)*
+* Can the web-app automatically generated the saved zither scores into a book? *(Yu Ting)*
 
 ## Possible Risks:
 #### Xiaoyang
@@ -31,6 +32,10 @@
 3. Web app limited to coding one major scale (D major)
 4. Issues may be left unsolved because developers are already occupied with what they currently have.
 5. Might have an issue including audio to play user’s score sheets
+#### Yu Ting 
+1. Publisher find that they only wanted to combine some of the save music scores to a book but not all
+2. Publisher find that they don’t like the styling of the book
+
 
 ## Solutions:
 * Different access levels(view, edit, comment) of music scores for users assigned by owner
