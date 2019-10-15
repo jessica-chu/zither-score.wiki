@@ -14,7 +14,7 @@
 * Can the web-app automatically generated the saved zither scores into a book? *(Yu Ting)*
 
 ## Possible Risks:
-#### Xiaoyang
+#### Xiaoyan
 1. Customers don't enjoy the interface of the web-app
 2. Customers think that the web-app is hard to use
 3. Customers can not find the tutorial of creating the music score
