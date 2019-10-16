@@ -12,9 +12,6 @@
 * Yu Ting Yang - yuting7376@gmail.com
 * Leah Meza - meza.isabela.leah@gmail.com
 ***
-# Searching for .... 
-* Reference Pages: labeled as `Ref[#]:[Page Keyword]`
-* Meeting Notes: labeled as `Meeting[#]:[date]`
 # Workflow
 * _Thursdays 1:00-1:45_ Group Meetings
 * _Sundays_ Prepare for status meeting. Finish any hw due that week. 
