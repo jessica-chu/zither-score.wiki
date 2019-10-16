@@ -1,4 +1,3 @@
-# User Stories
 ### Mengting Xia:
 1. As an administrator, I want to be able to delete shared music scores so I can remove certain prohibited or plagiarized music scores.
 2. As an administrator, I want to be able to ban the user from commenting so I can prevent that user from saying bad words to others.
