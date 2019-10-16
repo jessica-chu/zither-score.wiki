@@ -1,1 +1,0 @@
-# Guidelines to the Zither Score
