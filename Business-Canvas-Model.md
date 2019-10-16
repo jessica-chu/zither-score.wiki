@@ -1,4 +1,3 @@
-# Business Canvas Model
 ##  Value Proposition 
 > Which customer needs are we satisfying?
 -	Allow users to create music scores especially for Chinese zither on a website and no hand drawing required 
