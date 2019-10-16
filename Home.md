@@ -13,7 +13,6 @@
 * Leah Meza - meza.isabela.leah@gmail.com
 ***
 # Searching for .... 
-* Homework Pages: labeled as `Homework[#]:Problem[#]`
 * Reference Pages: labeled as `Ref[#]:[Page Keyword]`
 * Meeting Notes: labeled as `Meeting[#]:[date]`
 # Workflow
