@@ -1,4 +1,7 @@
-# Meeting 1 - 10/10/19
+# [10.17.19] Meeting #2
+
+---
+# [10.10.19] Meeting #1
 1. **Homework 5**
 *  We created a google drive folder to host all our homeworks and presentations. Link can be found on Home page.
 * Problem 3 - due 
