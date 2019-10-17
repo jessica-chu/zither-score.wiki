@@ -3,7 +3,7 @@
 ### [Meetings](https://github.com/jessica-chu/zither-score/wiki/Meetings)
 
 ### References
-#### [Business Canvas Model](https://github.com/jessica-chu/zither-score/wiki/Business-Canvas-Model)
-#### [Javelin Board](https://github.com/jessica-chu/zither-score/wiki/Javelin-Board)
-#### [Personas](https://github.com/jessica-chu/zither-score/wiki/Personas)
-#### [User Stories](https://github.com/jessica-chu/zither-score/wiki/User-Stories)
+i. [Business Canvas Model](https://github.com/jessica-chu/zither-score/wiki/Business-Canvas-Model)
+ii. [Javelin Board](https://github.com/jessica-chu/zither-score/wiki/Javelin-Board)
+iii. [Personas](https://github.com/jessica-chu/zither-score/wiki/Personas)
+iv. [User Stories](https://github.com/jessica-chu/zither-score/wiki/User-Stories)
