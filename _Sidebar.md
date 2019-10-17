@@ -4,4 +4,5 @@
 #### [Javelin Board](https://github.com/jessica-chu/zither-score/wiki/Javelin-Board)
 #### [Personas](https://github.com/jessica-chu/zither-score/wiki/Personas)
 #### [User Stories](https://github.com/jessica-chu/zither-score/wiki/User-Stories)
+___
 ### [Meetings](https://github.com/jessica-chu/zither-score/wiki/Meetings)
