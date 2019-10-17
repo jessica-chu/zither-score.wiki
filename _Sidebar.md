@@ -1,5 +1,7 @@
 ### [Home](https://github.com/jessica-chu/zither-score/wiki)
+
 ### [Meetings](https://github.com/jessica-chu/zither-score/wiki/Meetings)
+
 ### References
 #### [Business Canvas Model](https://github.com/jessica-chu/zither-score/wiki/Business-Canvas-Model)
 #### [Javelin Board](https://github.com/jessica-chu/zither-score/wiki/Javelin-Board)
