@@ -1,5 +1,20 @@
 # [10.17.19] Meeting #2
-
+* Briefly went over the basics of [numbered music notation](https://en.wikipedia.org/wiki/Numbered_musical_notation)
+* Put user stories into issues 
+* Extra user stories (as a user...)
+    * open text field for each bar
+    * create bars
+    * limit 8 "notes" (numbers) in each bar
+    * save as .pdf to local computer
+    * add title of score sheet
+    * add author of score sheet
+    * Positioning of notes
+* **This weekend: Get main function of this app working**
+* Login can be done later
+* Drawing up wireframe
+* Look out for upcoming homework this weekend
+* Created a survey to get data.
+  * _10.18.19_ Event by Chinese Culture Club in CCNY, interview instructor  
 ---
 # [10.10.19] Meeting #1
 1. **Homework 5**
