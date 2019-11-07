@@ -1,5 +1,5 @@
 # [11.07.19] Meeting #5
-* EditScore.js
+### EditScore.js
 * **GraphQL schema**: 
     Note {
         number,
