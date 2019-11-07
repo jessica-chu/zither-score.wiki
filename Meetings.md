@@ -1,3 +1,24 @@
+# [11.07.19] Meeting #5
+* EditScore.js
+* **GraphQL schema** 
+    Note {
+        number,
+        dot,
+        doubleDot,
+        line,
+        doubleLine,
+        curve,
+        position
+    }
+* Time signature: 4/4
+* .modal when user clicks 'Create new score'
+   - Title
+   - Public/Private
+* Hidden divs for input (color differentiable?)
+* Max of 2 dots above *or* below (cannot be above and below)
+* Max of double underlines
+* Side nav-bar for Library.js
+---
 # [10.31.19] Meeting #4
 * jsPDF - Client-side JavaScript PDF generator
 ---
