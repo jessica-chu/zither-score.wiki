@@ -1,3 +1,16 @@
+# [11.14.19] Meeting #6
+* EditScore.js
+  * changing the input
+  * hover for + to see symbol
+  * `<div>` on top and bottom
+  * max of 32 bars (may change if needed to fit page)
+    * 4 bars on each row
+**This week: Important Tasks**
+1. Tests
+2. Database, discover, search results
+3. EditScore: input (changing entire structure)
+4. EditScore: symbols (popup)
+---
 # [11.07.19] Meeting #5
 ### EditScore.js
 * **GraphQL schema**: 
