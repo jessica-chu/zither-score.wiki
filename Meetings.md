@@ -5,7 +5,7 @@
   * `<div>` on top and bottom
   * max of 32 bars (may change if needed to fit page)
     * 4 bars on each row
-**This week: Important Tasks**
+### **This week: Important Tasks**
 1. Tests
 2. Database, discover, search results
 3. EditScore: input (changing entire structure)
